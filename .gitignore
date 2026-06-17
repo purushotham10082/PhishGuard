@@ -1,0 +1,77 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+dist/
+build/
+.vite/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ml/models/*.joblib
+ml/models/*.pkl# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+env/
+.venv/
+*.pyc
+
+# ── Node ──────────────────────────────────────────────────
+node_modules/
+.npm
+*.tsbuildinfo
+
+# ── Build outputs ─────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+
+# ── Environment ───────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Database ──────────────────────────────────────────────
+*.db
+*.sqlite3
+
+# ── ML models (large binaries) ────────────────────────────
+ml/models/*.joblib
+ml/models/*.pkl
+ml/models/*.h5
+# Keep metrics.json
+!ml/models/metrics.json
+!ml/models/.gitkeep
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker ───────────────────────────────────────────────
+.docker/
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
